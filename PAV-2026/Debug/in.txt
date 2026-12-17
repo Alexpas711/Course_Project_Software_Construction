@@ -1,0 +1,87 @@
+fn fact#(n#) [
+  ch
+  [
+    n <= 1: [ ret 1; ]
+  ]
+  ret n * fact(n - 1);
+]
+fn inrange?(n#, lo#, hi#) [
+  ret n >= lo and n <= hi;
+]
+fn nextch&(c&) [
+  ret chr(ord(c) + 1);
+]
+fn greet(name$) [
+  ch
+  [
+    len(name) == 0: [ out "nobody"; ret; ]
+  ]
+  out "hello";
+  out name;
+]
+fn describe(code#) [
+tp word1$ = "apple";
+  sw(9) [
+    0xA: [ out "ten"; ]
+    0b101, 0x1F: [ out "5 or 31"; ]
+  ]
+out word1;
+]
+fn main() [
+  tp a# = 42;
+  tp b# = 0xA;
+  tp c& = 'a';
+  tp word$ = "apple";
+  tp flag? = yes;
+  tp i# = 0;
+  tp total# = 0;
+  tp code#;
+  tp letter&;
+  out a + b * 2;
+  out (a + b) * 2;
+  out (a - b) / 0b10;
+  out 0x7FFF + 1;
+  out a == b;
+  out a != b;
+  out a < b;
+  out a > b;
+  out a <= b;
+  out a >= b;
+  out c < 'z';
+  out flag and inrange(a, 0, 0xFF);
+  out no or flag;
+  out not flag;
+  out sum(fact(0b101), b);
+  out abs(b - a);
+  out min(a, b);
+  out max(a, b);
+  out even(a);
+  out strcmp(word, "banana");
+  out len(word);
+  out ord(c);
+  out chr(0x42);
+  out nextch(c);
+  greet(word);
+  greet("");
+  describe(0xA);
+  describe(0b101);
+  describe(0x1F);
+  describe(a);
+  lp(i < 0b101) [
+    ch
+    [
+      i == 0: [ out "start"; ]
+      even(i): [ total = total + i; ]
+      else: [ out i; ]
+    ]
+    i = i + 1;
+  ]
+  out total;
+  out "enter number";
+  inp code;
+  describe(code);
+  out "enter char";
+  inp letter;
+  out letter;
+  out ord(letter);
+]

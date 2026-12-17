@@ -1,0 +1,24 @@
+#pragma once
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <string_view>
+#include <filesystem>
+#include <locale>
+#include <cstdlib>
+#include <cwchar>
+#include <iomanip>
+#include <cstdio>
+#include <tchar.h>
+#include <ctime>
+#include <cstring>
+#include <cstdarg>
+
+#include "Error.h"
+#include "Parm.h"
+#include "In.h"
+#include "Log.h"
+#include "FST.h"
+#include "IT.h"
+#include "LT.h"
+#include "Lex.h"

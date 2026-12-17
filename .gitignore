@@ -1,0 +1,30 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.vsidx
+*.VC.db
+*.obj
+*.exe
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+Release/
+x64/
+**/Debug/*
+!**/Debug/*.asm
+!**/Debug/in.txt
+!**/Debug/*.input.txt
+*.generated.asm
+
+# Local logs and settings
+/logs/
+*.log
+log.txt
+.env
